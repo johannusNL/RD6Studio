@@ -14,7 +14,7 @@
 
 ## Requirements
 
-Windows 10 / 11 (64-bit). A Behringer RD-6 connected over USB for READ/WRITE and live playback; the simulator works without one.
+Windows 10 / 11 (64-bit). A macOS build is on its way - release date to be announced, with EUR 5 off when you combine platforms. A Behringer RD-6 connected over USB for READ/WRITE and live playback; the simulator works without one.
 
 ## Support
 
